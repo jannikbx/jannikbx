@@ -33,7 +33,7 @@ Services I self-host on my Proxmox box (Portainer-managed):
 [![n8n](https://img.shields.io/badge/n8n-EA4B71?logo=n8n&logoColor=white)](https://n8n.io)
 [![Open WebUI](https://img.shields.io/badge/Open%20WebUI-412991)](https://github.com/open-webui/open-webui)
 [![RustDesk](https://img.shields.io/badge/RustDesk-E24D4D)](https://rustdesk.com)
-[![Headwind MDM](https://img.shields.io/badge/Headwind%20MDM-0F6CBF)](https://github.com/hmdm-project)
+[![Headwind MDM](https://img.shields.io/badge/Headwind%20MDM-0F6CBF)](https://github.com/h-mdm/hmdm-server)
 [![Nginx Proxy Manager](https://img.shields.io/badge/Nginx%20Proxy%20Manager-009639?logo=nginx&logoColor=white)](https://nginxproxymanager.com)
 [![Odoo](https://img.shields.io/badge/Odoo-714B67?logo=odoo&logoColor=white)](https://www.odoo.com)
 
@@ -59,21 +59,14 @@ Services I self-host on my Proxmox box (Portainer-managed):
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=jannikbx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=c9d1d9" />
-  <img alt="GitHub Stats" src="https://github-readme-stats.vercel.app/api?username=jannikbx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=e8590c&icon_color=e8590c&text_color=24292f" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=jannikbx&layout=compact&hide_border=true&bg_color=0d1117&title_color=f97316&text_color=c9d1d9" />
-  <img alt="Top Languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jannikbx&layout=compact&hide_border=true&bg_color=ffffff&title_color=e8590c&text_color=24292f" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=jannikbx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=0d1117&title_color=f97316&icon_color=f97316&text_color=c9d1d9" />
+  <img alt="GitHub Stats" src="https://github-stats-extended.vercel.app/api?username=jannikbx&show_icons=true&hide_border=true&include_all_commits=true&count_private=true&bg_color=ffffff&title_color=e8590c&icon_color=e8590c&text_color=24292f" />
 </picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=jannikbx&hide_border=true&background=0d1117&ring=f97316&fire=f97316&currStreakLabel=f97316&currStreakNum=c9d1d9&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" />
   <img alt="GitHub Streak" src="https://streak-stats.demolab.com?user=jannikbx&hide_border=true&background=ffffff&ring=e8590c&fire=e8590c&currStreakLabel=e8590c&currStreakNum=24292f&sideNums=24292f&sideLabels=24292f&dates=57606a" />
 </picture>
-
-<img alt="GitHub Trophies" src="https://github-profile-trophy.vercel.app/?username=jannikbx&theme=radical&no-frame=true&no-bg=true&row=1&column=7&margin-w=8" />
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=jannikbx&bg_color=0d1117&color=c9d1d9&line=f97316&point=ffffff&area=true&hide_border=true" />
